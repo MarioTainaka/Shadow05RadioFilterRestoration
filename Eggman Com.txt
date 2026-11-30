@@ -1,0 +1,7 @@
+FilterCurve:f0="196.75031" f1="220.82166" f2="796.55225" f3="1072.4715" f4="2078.0106" f5="3973.0677" f6="9152.7359" FilterLength="8191" InterpolateLin="0" InterpolationMethod="B-spline" v0="-27.765045" v1="0.25787926" v2="-0.25787735" v3="12.120344" v4="0.25787926" v5="0.42979813" v6="-10.057308"
+Distortion:DC_Block="0" Noise_Floor="-70" Parameter_1="60" Parameter_2="80" Repeats="0" Threshold_dB="-4" Type="Soft Clipping"
+BassAndTreble:Bass="0" Gain="0" Link_Sliders="0" Treble="6"
+BassAndTreble:Bass="0" Gain="0" Link_Sliders="0" Treble="2"
+Limiter:kneeWidthDb="2" lookaheadMs="1" makeupTargetDb="-1" releaseMs="20" showActual="1" showInput="0" showOutput="1" showTarget="0" thresholdDb="-5"
+Import2:Filename="C:\\case\\radio.wav"
+ExportWav:
