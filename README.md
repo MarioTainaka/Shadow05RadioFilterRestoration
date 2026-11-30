@@ -1,2 +1,2 @@
 # Shadow05RadioFilterRestoration
-Update repo for the Radio Filter Restoration mod for Shadow Recompiled
+Update repo for the Radio Filter Restoration mod for Shadow Recompiled. You can download the main mod here: TBD
